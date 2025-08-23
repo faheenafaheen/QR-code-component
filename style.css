@@ -36,9 +36,12 @@ img{
     /* display: flex;
     flex-direction: column; */
     text-align: center;
+    color:var(--Slate-500);
 }
 
 .text-card p{
   width:280px;
-  color:var(--Slate-500)
+  color:var(--Slate-500);
+  font-weight:400;
 } 
+
